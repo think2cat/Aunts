@@ -22,9 +22,9 @@
 .feature-review{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:40px;background:linear-gradient(115deg,#f3f7f2,#fffdfc)}
 .feature-review>div:first-child{max-width:560px}
 .review-screenshot{display:block;flex:0 0 220px;width:220px;max-width:100%;height:auto;border-radius:20px;box-shadow:0 14px 32px #8047591c}
-.mood-visual{display:flex;gap:10px;margin:24px 0 4px}
-.mood-visual i{display:grid;place-items:center;width:36px;height:36px;border:1px solid #efd3dc;border-radius:50%;background:#f7e4ea;color:#b45170;font-size:12px;font-style:normal}
-.mood-visual i:nth-child(3){border-color:#b45170;background:#b45170;color:#fff}
+.mood-visual{display:flex;align-items:center;gap:10px;margin:24px 0 4px}
+.mood-visual img{width:44px;height:44px;flex:none;border-radius:50%;box-shadow:0 4px 12px #a8708518}
+.mood-visual img:nth-child(3){width:50px;height:50px;box-shadow:0 0 0 2px #d98aa4,0 6px 16px #a8708524}
 .feature-today{background:linear-gradient(150deg,#fff,#fdf4ee)}
 .feature-today .feature-link{margin-top:18px}
 @media(max-width:900px){.feature-review{padding:30px;gap:24px}.review-screenshot{flex-basis:180px;width:180px}}
